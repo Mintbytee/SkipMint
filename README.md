@@ -1,0 +1,2 @@
+# SkipMint
+privacy-policy
